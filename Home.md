@@ -2,6 +2,8 @@
 
 Web API backend managing user authorization, profile retrieval, and licenses.
 
+* **Target Framework:** `net10.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.User](https://github.com/ZiolkowskiJakub/DiGi.User/wiki)
