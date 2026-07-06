@@ -1,5 +1,3 @@
-# DiGi.User.WebAPI Wiki
-
 Web API backend managing user authorization, profile retrieval, and licenses.
 
 * **Target Framework:** `net10.0`
